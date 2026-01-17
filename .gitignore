@@ -1,0 +1,28 @@
+# Dependencies
+lib/
+node_modules/
+
+# Build files
+out/
+cache/
+artifacts/
+
+# Environment files
+.env
+*.env
+
+# Broadcast/deployment data
+broadcast/
+deployments/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+EOF
